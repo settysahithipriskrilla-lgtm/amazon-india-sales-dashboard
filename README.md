@@ -19,7 +19,7 @@ This project analyzes Amazon India sales data to uncover revenue drivers, profit
 ---
 
 ## Dataset Details
-- **Source File:** `data/Amazon Sales Data India.xlsx`[span_3](start_span)[span_3](end_span)
+- **Source File:** `data/Amazon Sales Data India.xlsx`
 - **Scope:** Replace this line with your exact row count, column count, and date range from Excel before committing.
 
 ---
